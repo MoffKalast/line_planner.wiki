@@ -17,6 +17,7 @@ The robot will return to this spot after it's done.
 
 ![image](https://github.com/MoffKalast/line_planner/assets/9977799/c8b3a32f-05e8-4d9f-b20f-4ba87abfc669)
 
+(the center of the polygon is what's used)
 
 ![image](https://github.com/MoffKalast/line_planner/assets/9977799/8d26af17-396c-40aa-9bdb-c57bf9dbf73b)
 
