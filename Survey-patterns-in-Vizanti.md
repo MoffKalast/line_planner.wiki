@@ -1,6 +1,6 @@
 ### Add topics
 
-First use dynamics configure to set the distance between lines (value in meters):
+First use dynamic configure to set the distance between lines (value in meters):
 
 ![image](https://github.com/MoffKalast/line_planner/assets/9977799/c0e2fbd6-d3b3-4422-b337-30e6755c3724)
 
