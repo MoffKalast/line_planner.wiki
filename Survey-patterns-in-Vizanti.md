@@ -27,6 +27,8 @@ The selected pattern will be fit into this area and sent to the planner.
 
 ![image](https://github.com/MoffKalast/line_planner/assets/9977799/8f7b5806-0cda-4f77-aa74-2fb2d96355f9)
 
+Click and drag.
+
 ![image](https://github.com/MoffKalast/line_planner/assets/9977799/5d0f25fc-a999-4aa8-8658-6fd58367b389)
 
 The robot will always start at the top left point, something that may not be optimal in all cases. The final leg takes it to the home point if specified.
