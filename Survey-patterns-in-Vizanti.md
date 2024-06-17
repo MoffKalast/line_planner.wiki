@@ -21,6 +21,7 @@ The robot will return to this spot after it's done.
 
 ![image](https://github.com/MoffKalast/line_planner/assets/9977799/8d26af17-396c-40aa-9bdb-c57bf9dbf73b)
 
+--------
 ### Set the area
 
 The selected pattern will be fit into this area and sent to the planner.
